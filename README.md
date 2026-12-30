@@ -1314,3 +1314,25 @@ To add a plugin:
 2. Submit a PR with the plugin repo URL. Scanner CI in the source repository is optional for listing and recommended for security.
 
 **You do not need to copy plugin files into this repo.** A generator fetches your bundle from your source repo and regenerates catalog files automatically.
+
+## Citing this fork
+
+For the original work, please cite [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) and follow its citation instructions. Use the entry below to identify this fork.
+
+Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026awesomeaiplugins,
+  author       = {{hashgraph-online/awesome-ai-plugins contributors} and Gökay Aydoğan},
+  title        = {{awesome-ai-plugins (gokayfem fork of hashgraph-online/awesome-ai-plugins)}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/awesome-ai-plugins}},
+  note         = {GitHub fork of hashgraph-online/awesome-ai-plugins, maintained by gokayfem},
+  url          = {https://github.com/gokayfem/awesome-ai-plugins}
+}
+```
+
+</details>
